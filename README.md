@@ -38,6 +38,11 @@ Tool used for editing DATs: https://github.com/Frankie-hz/Kraken
 - ROM/301/114.dat	| GeneralItems2 (JP)
 - ROM/301/115.dat	| GeneralItems2
 
+### Key Item DATs
+- ROM/175/35.DAT  | Key Items
+
+  Keeps White Card and Black Card as temporary key items beside Red Card (retail lists them as permanent).
+
 ### Spell DATs
 - ROM\118\114     | Data Dat (Spell and abilities)
 - ROM\181\73.DAT  | Names
