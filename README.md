@@ -300,3 +300,36 @@ Tool used for editing DATs: https://github.com/Frankie-hz/Kraken
   to match the era_map_vendors server module (BUG-3259).
 
   Existing changes in all twelve files are kept.
+
+#### Gold World Pass Dealers
+- ROM/21/41.DAT | Port San d'Oria | Ambleon (event 710)
+- ROM/21/45.DAT | Port Bastok     | Kachada (event 96)
+- ROM/21/51.DAT | Heavens Tower   | Gamimi (event 10000)
+- ROM/25/41.DAT | Port San d'Oria (Dialogue)
+- ROM/25/45.DAT | Port Bastok (Dialogue)
+- ROM/25/51.DAT | Heavens Tower (Dialogue)
+
+  Restores the 2008 "Gold World Pass benefits" dialogue: one item list over two pages (31 items, none added after 2007),
+  the Guide Beret, Sprout Beret and first-day item handed over without a menu, no 70th day,
+  and the explanation ends after its fifth line. The purchase half of the event is unchanged.
+  Days are reworded as levels 10, 50 and 65
+  to match the phoenix_gold_world_pass server module, which sends the 2008 event parameters.
+  The Pitchfork and Pitchfork +1 trade places in the list with the Wooden Katana and Hardwood Katana.
+  The server hides the items of seasonal events Phoenix has not held yet, and hiding the first item of the second page
+  also hides "Next page.", so that item has to be one the server offers.
+  The module and these six files have to ship together. English only: the Japanese dialogue is not patched.
+
+  Built from the 2008 client's dealer event with xi-ai `scripts/gold_world_pass_event_patch.py`.
+
+  Existing changes in ROM/21/41 and ROM/21/45 are kept.
+
+#### Gold World Pass Berets
+- ROM/118/109.DAT | Armor      | Sprout Beret (15198), Guide Beret (15199)
+- ROM/0/7.DAT     | Armor (JP) | Sprout Beret (15198), Guide Beret (15199)
+
+  Restores the 2008 records, from before the August 2017 update gave the berets point bonuses:
+  the level restriction help text, a party member as the target, a 3 second casting time, a 30 second use delay,
+  and a 10 minute (Sprout) or 30 minute (Guide) reuse delay.
+  The server module gives both berets no bonus and runs the enchantments between a player and the friends they invited.
+
+  Built from the 2008 client's armor DATs with xi-ai `scripts/gold_world_pass_beret_patch.py`.
