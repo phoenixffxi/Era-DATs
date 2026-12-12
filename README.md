@@ -333,3 +333,19 @@ Tool used for editing DATs: https://github.com/Frankie-hz/Kraken
   The server module gives both berets no bonus and runs the enchantments between a player and the friends they invited.
 
   Built from the 2008 client's armor DATs with xi-ai `scripts/gold_world_pass_beret_patch.py`.
+
+#### Drachen Roll and Puppet Roll
+- ROM/118/107.DAT | Usable Items              | Dragoon Die (5490), Puppetmaster Die (5494)
+- ROM/0/5.DAT     | Usable Items (JP)         | Dragoon Die (5490), Puppetmaster Die (5494)
+- ROM/181/74.DAT  | Ability Descriptions      | Puppet Roll (627)
+- ROM/181/70.DAT  | Ability Descriptions (JP) | Puppet Roll (627)
+
+  Restores the dice text from before the February 2012 update swapped the two rolls.
+  Dragoon Die teaches Drachen Roll at COR Lv.52 and raises pet magic attack and magic accuracy,
+  and Puppetmaster Die teaches Puppet Roll at COR Lv.23 and raises pet accuracy.
+  Puppet Roll's ability text no longer mentions ranged accuracy, which it didn't have before the swap.
+  Drachen Roll's ability text and both lucky numbers were already era.
+  This matches the era COR job adjustments in the LandSandBoat era modules (ENABLE_ABYSSEA = 0),
+  and the server change and these four files have to ship together.
+
+  Built from the repo's current copies, so every other change in these files is kept.
