@@ -36436,7 +36436,7 @@ items:
     article_type: A
     singular_name: dragoon die
     plural_name: dragoon dice
-    description: "COR Lv.23\nTeaches the Phantom Roll ability\n\"Drachen Roll.\" \nEnhances pet accuracy and ranged accuracy for party members within area of effect."
+    description: "COR Lv.52\nTeaches the Phantom Roll ability\n\"Drachen Roll.\" \nEnhances pet magic attack and magic accuracy for party members within area of effect."
   flags:
   - CanTradeNPC
   - CanUse
@@ -36536,7 +36536,7 @@ items:
     article_type: A
     singular_name: puppetmaster die
     plural_name: puppetmaster dice
-    description: "COR Lv.52\nTeaches the Phantom Roll ability\n\"Puppet Roll.\" \nEnhances pet magic attack and magic accuracy for party members within area of effect."
+    description: "COR Lv.23\nTeaches the Phantom Roll ability\n\"Puppet Roll.\" \nEnhances pet accuracy for party members within area of effect."
   flags:
   - CanTradeNPC
   - CanUse
