@@ -990,7 +990,6 @@ sections:
     recast_time: 60
     level_required:
       MON: 15
-      PLD: 30
       WHM: 15
     id: 40
     icon_id: 6
@@ -3521,7 +3520,7 @@ sections:
     cast_time: 32
     recast_time: 240
     level_required:
-      SCH: 75
+      SCH: 70
       WHM: 60
     id: 21
     icon_id: 6
