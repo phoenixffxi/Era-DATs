@@ -349,3 +349,27 @@ Tool used for editing DATs: https://github.com/Frankie-hz/Kraken
   and the server change and these four files have to ship together.
 
   Built from the repo's current copies, so every other change in these files is kept.
+
+#### New Year Sheep
+- ROM/24/37.DAT  | West Ronfaure (Dialogue)
+- ROM/24/40.DAT  | Valkurm Dunes (Dialogue)
+- ROM/24/41.DAT  | Jugner Forest (Dialogue)
+- ROM/24/43.DAT  | North Gustaberg (Dialogue)
+- ROM/24/46.DAT  | Pashhow Marshlands (Dialogue)
+- ROM/24/48.DAT  | Beaucedine Glacier (Dialogue)
+- ROM/24/49.DAT  | Xarcabard (Dialogue)
+- ROM/24/52.DAT  | West Sarutabaruta (Dialogue)
+- ROM/24/55.DAT  | Buburimu Peninsula (Dialogue)
+- ROM/24/56.DAT  | Meriphataud Mountains (Dialogue)
+- ROM/24/63.DAT  | Qufim Island (Dialogue)
+- ROM2/17/47.DAT | Eastern Altepa Desert (Dialogue)
+- ROM2/17/54.DAT | The Sanctuary of Zi'Tah (Dialogue)
+- ROM2/17/56.DAT | Yuhtunga Jungle (Dialogue)
+- ROM2/17/57.DAT | Yhoator Jungle (Dialogue)
+
+  Replaces the 2026 horse's nine New Year lines with the 2027 sheep's, copied from the December 2026 client.
+  Every other zone in the event already reads them from the client.
+  This matches the new_year_2007 server module, which sends these lines by message ID,
+  so it needs the December 2026 client (30261204_0) or newer.
+
+  Built from the repo's current copies, so every other change in these files is kept.
