@@ -6494,7 +6494,7 @@ items:
   puppet:
     slot: Attachment
     element_charge:
-      fire: 2
+      fire: 1
       ice: 0
       wind: 0
       earth: 0
